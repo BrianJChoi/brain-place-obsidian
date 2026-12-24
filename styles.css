@@ -1,0 +1,123 @@
+.brain-place-panel .brain-place-block {
+  margin-bottom: 1.2em;
+}
+
+.brain-place-panel h4 {
+  margin: 0 0 0.3em;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+.brain-place-time {
+  font-size: 2em;
+  font-variant-numeric: tabular-nums;
+}
+
+.brain-place-dim,
+.brain-place-sample {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.brain-place-sample {
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 0.4em 0.6em;
+}
+
+.brain-place-tasks li.is-done {
+  text-decoration: line-through;
+  color: var(--text-faint);
+}
+
+.brain-place-tasks li.is-must {
+  font-weight: var(--font-semibold);
+}
+
+.brain-place-warn {
+  color: var(--text-error);
+}
+
+.brain-place-preview {
+  white-space: pre-wrap;
+  font-size: var(--font-ui-small);
+  background: var(--background-secondary);
+  padding: 0.6em;
+  border-radius: var(--radius-s);
+}
+
+.brain-place-panel button {
+  margin: 0.3em 0.3em 0 0;
+}
+
+.brain-place-start {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin: 0.4em 0;
+}
+
+.brain-place-start input.is-hidden {
+  display: none;
+}
+
+.brain-place-start input,
+.brain-place-start select {
+  max-width: 100%;
+}
+
+.brain-place-phase {
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-semibold);
+}
+
+.brain-place-note {
+  color: var(--text-success);
+}
+
+.brain-place-posts li {
+  display: flex;
+  gap: 0.3em;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.brain-place-posts li.is-unread a {
+  font-weight: var(--font-semibold);
+}
+
+.brain-place-small {
+  font-size: var(--font-ui-smaller);
+  padding: 0 0.5em;
+}
+
+.brain-place-modal .brain-place-pick {
+  list-style: none;
+  padding: 0;
+}
+
+.brain-place-modal .brain-place-pick li {
+  display: flex;
+  gap: 0.5em;
+  align-items: center;
+  padding: 0.2em 0;
+}
+
+.brain-place-modal .brain-place-preview {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 0.5em 0.8em;
+  margin: 0.6em 0;
+}
+
+.brain-place-modal pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.is-mobile .brain-place-panel button,
+.is-mobile .brain-place-modal button {
+  min-height: 44px;
+}

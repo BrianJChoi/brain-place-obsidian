@@ -1,0 +1,21 @@
+{
+  "name": "brain-place-obsidian",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Brain Place for Obsidian: focus and mokakko records into a dated mokakko note (default 모각코/YYYY-MM-DD 모각코.md), a side panel for the place.",
+  "license": "MIT",
+  "author": "BC (Brain Trinity)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch",
+    "check": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "obsidian": "1.16.0",
+    "typescript": "7.0.2"
+  }
+}

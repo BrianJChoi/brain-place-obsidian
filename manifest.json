@@ -1,0 +1,9 @@
+{
+  "id": "brain-place",
+  "name": "Brain Place",
+  "version": "0.1.0",
+  "minAppVersion": "1.16.2",
+  "description": "Writes your Brain Place focus and mokakko sessions into dated notes, once each. A side panel for the room; sends only the to-dos and posts you pick, after a preview.",
+  "author": "BC (Brain Trinity)",
+  "isDesktopOnly": false
+}
